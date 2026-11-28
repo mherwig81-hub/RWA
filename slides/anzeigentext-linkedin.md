@@ -28,12 +28,14 @@ das erwartet Sie im 1. Young RWA-Facharztkurs!
 Prof. N. Eter (Tagungspräsidentin) und Prof. M. Herwig-Carl
 (Schriftführerin der RWA) laden herzlich ein!
 
-👉 Jetzt anmelden – die Plätze sind begrenzt!
+👉 Jetzt anmelden – die Plätze sind begrenzt:
+   189. RWA-Versammlung | Anmeldung
+   https://www.conferencemanager.de/189rwa-versammlung
 
 ## Empfohlene Kampagnen-Einstellungen
 
 - Anzeigenformat: Sponsored Content, Single Image
 - Bild: `RWA-Facharztkurs_Slide_1200x627.png` (Landscape) oder `RWA-Facharztkurs_Slide_1200x1200.png` (quadratisch)
-- CTA-Button: „Anmelden"
+- CTA-Button: „Anmelden“ mit Ziel-URL: https://www.conferencemanager.de/189rwa-versammlung
 - Zielgruppe: Assistenzärzte / Fachärzte für Augenheilkunde in Deutschland (Fokus NRW), Interessen Ophthalmologie / medizinische Weiterbildung
 - Laufzeit: bis 3.1.2027 (Anmeldeschluss für den inklusiven Mitgliedszugang), spätestens bis 29.1.2027
