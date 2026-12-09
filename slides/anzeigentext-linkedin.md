@@ -18,7 +18,7 @@ das erwartet Sie im 1. Young RWA-Facharztkurs!
 🕚 11–12 Uhr: Kontaktlinsenanpassung
    (Dr. Matthias Georgi, Lindau)
 🕛 12–13 Uhr: Elektrophysiologie
-   (Dr. Ralph-Laurent Merté, Münster)
+   (Prof. K. Pfau, Münster)
 
 💶 Für Assistenzärzte in der Weiterbildung bei Anmeldung
    bis zum 3.1.2027 im RWA-Mitgliedsbeitrag inklusive.
@@ -30,12 +30,12 @@ Prof. N. Eter (Tagungspräsidentin) und Prof. M. Herwig-Carl
 
 👉 Jetzt anmelden – die Plätze sind begrenzt:
    189. RWA-Versammlung | Anmeldung
-   https://www.conferencemanager.de/189rwa-versammlung
+   https://www.RWA-augen.de
 
 ## Empfohlene Kampagnen-Einstellungen
 
 - Anzeigenformat: Sponsored Content, Single Image
 - Bild: `RWA-Facharztkurs_Slide_1200x627.png` (Landscape) oder `RWA-Facharztkurs_Slide_1200x1200.png` (quadratisch)
-- CTA-Button: „Anmelden“ mit Ziel-URL: https://www.conferencemanager.de/189rwa-versammlung
+- CTA-Button: „Anmelden“ mit Ziel-URL: https://www.RWA-augen.de
 - Zielgruppe: Assistenzärzte / Fachärzte für Augenheilkunde in Deutschland (Fokus NRW), Interessen Ophthalmologie / medizinische Weiterbildung
 - Laufzeit: bis 3.1.2027 (Anmeldeschluss für den inklusiven Mitgliedszugang), spätestens bis 29.1.2027
