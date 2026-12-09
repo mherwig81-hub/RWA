@@ -18,7 +18,7 @@ das erwartet Sie im 1. Young RWA-Facharztkurs!
 🕚 11–12 Uhr: Kontaktlinsenanpassung
    (Dr. Matthias Georgi, Lindau)
 🕛 12–13 Uhr: Elektrophysiologie
-   (Prof. K. Pfau, Münster)
+   (Prof. K. Pfau, Bonn)
 
 💶 Für Assistenzärzte in der Weiterbildung bei Anmeldung
    bis zum 3.1.2027 im RWA-Mitgliedsbeitrag inklusive.
