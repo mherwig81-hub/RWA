@@ -14,11 +14,11 @@ das erwartet Sie im 1. Young RWA-Facharztkurs!
    Augenärzte e.V. in Münster
 
 🕘 9–11 Uhr: Ophthalmopathologie mit Live-Mikroskopieren
-   (Prof. Herwig-Carl & Prof. Löffler, Bonn)
+   (Prof. Martina Herwig-Carl & Prof. Karin Löffler, Bonn)
 🕚 11–12 Uhr: Kontaktlinsenanpassung
    (Dr. Matthias Georgi, Lindau)
 🕛 12–13 Uhr: Elektrophysiologie
-   (Prof. K. Pfau, Bonn)
+   (Prof. Kristina Pfau, Bonn)
 
 💶 Für Assistenzärzte in der Weiterbildung bei Anmeldung
    bis zum 3.1.2027 im RWA-Mitgliedsbeitrag inklusive.
